@@ -4,7 +4,7 @@ const app = document.querySelector('#app');
 const header = document.createElement('header');
 header.className = 'widget-header';
 const heading = document.createElement('h1');
-heading.textContent = "Studio One";
+heading.textContent = "Studio Two";
 header.append(heading);
 
 const body = document.createElement('main');
